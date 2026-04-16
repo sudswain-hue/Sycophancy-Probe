@@ -1,0 +1,10 @@
+anthropic
+python-dotenv
+datasets
+torch
+transformers
+pandas
+matplotlib
+seaborn
+tqdm
+requests
